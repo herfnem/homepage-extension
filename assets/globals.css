@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Catppuccin Mocha Theme (Dark Default) */
+    --background: 240 21% 15%; /* #1e1e2e Base */
+    --foreground: 226 64% 88%; /* #cdd6f4 Text */
+
+    --card: 240 21% 15%; /* #1e1e2e Base */
+    --card-foreground: 226 64% 88%; /* #cdd6f4 Text */
+ 
+    --popover: 240 21% 15%; /* #1e1e2e Base */
+    --popover-foreground: 226 64% 88%; /* #cdd6f4 Text */
+ 
+    --primary: 267 84% 81%; /* #cba6f7 Mauve (acting as primary accent) */
+    --primary-foreground: 240 21% 15%; /* #1e1e2e Base */
+ 
+    --secondary: 237 16% 23%; /* #313244 Surface0 */
+    --secondary-foreground: 226 64% 88%; /* #cdd6f4 Text */
+ 
+    --muted: 240 13% 19%; /* #181825 Mantle */
+    --muted-foreground: 239 13% 63%; /* #a6adc8 Subtext0 */
+ 
+    --accent: 237 16% 23%; /* #313244 Surface0 */
+    --accent-foreground: 226 64% 88%; /* #cdd6f4 Text */
+ 
+    --destructive: 343 81% 75%; /* #f38ba8 Red */
+    --destructive-foreground: 226 64% 88%; /* #cdd6f4 Text */
+
+    --border: 240 13% 19%; /* #181825 Mantle (or Surface0 #313244 for higher contrast) */
+    --input: 237 16% 23%; /* #313244 Surface0 */
+    --ring: 267 84% 81%; /* #cba6f7 Mauve */
+ 
+    --radius: 0.5rem;
+  }
+}
+ 
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
